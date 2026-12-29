@@ -2,7 +2,7 @@
   "name": "parkbee",
   "displayName": "ParkBee",
   "version": "1.0.0",
-  "description": "Find parking at ParkBee locations with a space free for your whole stay, see the total price with the service fee included, check that your car fits, and get a parkbee.com link to book and pay.",
+  "description": "Find parking at ParkBee locations with a space free for your whole stay, see the price for your exact times, check that your car fits, and get a parkbee.com link to book and pay.",
   "author": {
     "name": "ParkBee",
     "email": "support@parkbee.com",
@@ -16,9 +16,11 @@
     "travel",
     "booking",
     "netherlands",
-    "belgium"
+    "belgium",
+    "germany",
+    "united-kingdom"
   ],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/icon.png",
   "documentationUrl": "https://parkbee.com/mcp/docs",
   "supportUrl": "https://parkbee.com/mcp/docs",
   "privacyPolicyUrl": "https://parkbee.com/en/privacy",
