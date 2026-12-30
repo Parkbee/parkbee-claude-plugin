@@ -20,7 +20,7 @@
     "germany",
     "united-kingdom"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://parkbee.com/mcp/docs",
   "supportUrl": "https://parkbee.com/mcp/docs",
   "privacyPolicyUrl": "https://parkbee.com/en/privacy",
